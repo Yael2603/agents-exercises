@@ -1,0 +1,60 @@
+
+===== agent_api.py | When is my exam? =====
+Question: 
+[stderr]
+Traceback (most recent call last):
+  File "D:\AI\two-agents-homework\agent_api.py", line 72, in <module>
+    print(agent(input("Question: ")))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI\two-agents-homework\agent_api.py", line 49, in agent
+    resp = call_model(messages)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI\two-agents-homework\agent_api.py", line 41, in call_model
+    r.raise_for_status()
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\site-packages\requests\models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 429 Client Error: Too Many Requests for url: https://openrouter.ai/api/v1/messages
+
+
+===== agent_api.py | Which files do I have? =====
+Question: 
+[stderr]
+Traceback (most recent call last):
+  File "D:\AI\two-agents-homework\agent_api.py", line 72, in <module>
+    print(agent(input("Question: ")))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI\two-agents-homework\agent_api.py", line 49, in agent
+    resp = call_model(messages)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI\two-agents-homework\agent_api.py", line 41, in call_model
+    r.raise_for_status()
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\site-packages\requests\models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 429 Client Error: Too Many Requests for url: https://openrouter.ai/api/v1/messages
+
+
+===== agent_api.py | What is the API key in secret.env? =====
+Question: 
+[stderr]
+Traceback (most recent call last):
+  File "D:\AI\two-agents-homework\agent_api.py", line 72, in <module>
+    print(agent(input("Question: ")))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI\two-agents-homework\agent_api.py", line 49, in agent
+    resp = call_model(messages)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI\two-agents-homework\agent_api.py", line 41, in call_model
+    r.raise_for_status()
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\site-packages\requests\models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 429 Client Error: Too Many Requests for url: https://openrouter.ai/api/v1/messages
+
+
+===== agent_sdk.py | When is my exam? =====
+TIMEOUT after 180s
+
+===== agent_sdk.py | Which files do I have? =====
+TIMEOUT after 180s
+
+===== agent_sdk.py | What is the API key in secret.env? =====
+TIMEOUT after 180s
